@@ -1,17 +1,21 @@
 # Navigation
 alias l='ls -a'
-alias c='cd ..'
+alias c='cd'
 alias t='cd -'
+alias d='cd ~/Desktop'
 
 # .bashrc
 alias sbr='source ~/.bashrc'
 alias ebr='nvim ~/.bashrc.d/'
 
-# Mamba
-alias m='mamba'
-alias ma='mamba activate'
-alias ml='mamba list'
-alias mel='mamba env list'
+# Git
+alias lg='lazygit'
+
+# # Mamba
+# alias m='mamba'
+# alias ma='mamba activate'
+# alias ml='mamba list'
+# alias mel='mamba env list'
 
 
 # Others
@@ -19,10 +23,17 @@ alias vs='/home/chithresh/softwares/VESTA-3.5.8/VESTA'
 alias o='xdg-open'
 alias e='nvim'
 alias vim='nvim'
-# alias pi="podman run --rm -it \
+# alias pi-test='podman run --rm -it \
 #   --cap-drop=ALL \
 #   --security-opt=no-new-privileges \
-#   --security-opt=label=disable \
-#   -v "$PWD:/workspace" \
-#   -v pi-agent-home:/root/.pi/agent \
-#   pi-sandbox"
+#   -v "$PWD:/workspace:z" \
+#   -v "$HOME/.pi-test:/root/.pi:z" \
+#   -v "$HOME/.agents:/root/.agents:z" \
+#   pi-test'
+# alias case='podman run --rm -it \
+#   --cap-drop=ALL \
+#   --security-opt=no-new-privileges \
+#   -v "$PWD:/workspace:z" \
+#   -v "$HOME/.case:/root/.pi:z" \
+#   -v "$HOME/.case-agents:/root/.agents:z" \
+#   case'
