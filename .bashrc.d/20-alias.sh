@@ -2,7 +2,7 @@
 alias l='ls -a'
 alias c='cd'
 alias t='cd -'
-alias d='cd ~/Desktop'
+alias d='cd ~/data/workspace'
 
 # .bashrc
 alias sbr='source ~/.bashrc'
@@ -19,7 +19,7 @@ alias lg='lazygit'
 
 
 # Others
-alias vs='/home/chithresh/softwares/VESTA-3.5.8/VESTA'
+alias vs='/home/chithresh/softwares/vesta/VESTA'
 alias o='xdg-open'
 alias e='nvim'
 alias vim='nvim'
